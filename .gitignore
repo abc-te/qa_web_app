@@ -1,0 +1,7 @@
+.env
+*.sql
+*.dump
+*.pem
+*.key
+__pycache__/
+*.pyc
